@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<!-- Dòng trên báo trình duyệt: "Đây là file HTML" -->
+
+<html lang="vi">
+<!-- <html> là thẻ bao ngoài toàn bộ trang -->
+
+<head>
+  <!-- Phần <head> chứa thông tin CÀI ĐẶT, không hiển thị trên trang -->
+
+  <meta charset="UTF-8">
+  <!-- Cho phép hiển thị tiếng Việt (ă, ơ, ư...) -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Giúp trang hiển thị đẹp trên điện thoại -->
+
+  <title>Blog Của Tôi</title>
+  <!-- Tên hiện trên tab trình duyệt -->
+
+  <style>
+    /* ===== PHẦN CSS — Thiết kế giao diện ===== */
+
+    /* Đặt font và màu nền cho toàn trang */
+    body {
+      font-family: Arial, sans-serif; /* Font chữ */
+      background-color: #f5f5f5;     /* Màu nền xám nhạt */
+      color: #333;                   /* Màu chữ xám đậm */
+      margin: 0;                     /* Xóa khoảng trắng mặc định */
+      padding: 0;
+    }
+
+    /* Header — thanh tiêu đề trên cùng */
+    header {
+      background-color: #2c3e50;   /* Màu nền xanh đậm */
+      color: white;                /* Chữ trắng */
+      padding: 20px 40px;          /* Khoảng đệm trong: trên/dưới 20px, trái/phải 40px */
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    header p {
+      margin: 5px 0 0 0;
+      opacity: 0.7;                /* Chữ mờ hơn một chút */
+      font-size: 14px;
+    }
+
+    /* Phần nội dung chính — giữa trang */
+    main {
+      max-width: 800px;            /* Chiều rộng tối đa */
+      margin: 40px auto;           /* Căn giữa trang */
+      padding: 0 20px;             /* Khoảng cách hai bên */
+    }
+
+    /* Tiêu đề mục "Bài viết mới nhất" */
+    main h2 {
+      font-size: 20px;
+      color: #2c3e50;
+      border-bottom: 2px solid #2c3e50;  /* Gạch chân */
+      padding-bottom: 8px;
+    }
+
+    /* Mỗi thẻ bài viết */
+    .bai-viet {
+      background: white;           /* Nền trắng */
+      border-radius: 8px;          /* Góc bo tròn */
+      padding: 20px;               /* Khoảng đệm bên trong */
+      margin-bottom: 20px;         /* Khoảng cách giữa các bài */
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08); /* Đổ bóng nhẹ */
+    }
+
+    .bai-viet h3 {
+      margin: 0 0 8px 0;
+      font-size: 18px;
+      color: #2c3e50;
+    }
+
+    /* Ngày đăng */
+    .ngay {
+      font-size: 12px;
+      color: #999;
+      margin-bottom: 10px;
+    }
+
+    /* Đoạn tóm tắt */
+    .bai-viet p {
+      margin: 0 0 12px 0;
+      line-height: 1.6;            /* Giãn dòng cho dễ đọc */
+      color: #555;
+    }
+
+    /* Nút "Đọc thêm" */
+    .doc-them {
+      display: inline-block;
+      padding: 8px 16px;
+      background-color: #2c3e50;
+      color: white;
+      text-decoration: none;       /* Bỏ gạch chân link */
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    .doc-them:hover {
+      background-color: #34495e;   /* Đổi màu khi di chuột vào */
+    }
+
+    /* Footer — phần dưới cùng */
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #2c3e50;
+      color: rgba(255,255,255,0.6);
+      font-size: 13px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Phần <body> là nơi chứa NỘI DUNG hiển thị trên trang -->
+
+  <!-- HEADER: Tiêu đề trang -->
+  <header>
+    <h1>📝 Blog Của Tôi</h1>
+    <p>Nơi mình chia sẻ những điều thú vị trong cuộc sống</p>
+  </header>
+
+  <!-- MAIN: Nội dung chính -->
+  <main>
+    <h2>Bài viết mới nhất</h2>
+
+    <!-- Bài viết 1 -->
+    <!-- class="bai-viet" gắn style CSS đã định nghĩa ở trên -->
+    <div class="bai-viet">
+      <h3>Làm thế nào để học lập trình hiệu quả?</h3>
+      <div class="ngay">📅 18 tháng 2, 2026</div>
+      <p>Học lập trình không khó nếu bạn biết cách đúng. Điều quan trọng nhất là thực hành mỗi ngày, dù chỉ 30 phút...</p>
+      <a href="#" class="doc-them">Đọc thêm →</a>
+    </div>
+
+    <!-- Bài viết 2 -->
+    <div class="bai-viet">
+      <h3>Sài Gòn — Thành phố không bao giờ ngủ</h3>
+      <div class="ngay">📅 15 tháng 2, 2026</div>
+      <p>Mỗi góc phố Sài Gòn đều có một câu chuyện riêng. Từ những quán cà phê vỉa hè đến những tòa nhà cao tầng hiện đại...</p>
+      <a href="#" class="doc-them">Đọc thêm →</a>
+    </div>
+
+    <!-- Bài viết 3 -->
+    <div class="bai-viet">
+      <h3>5 cuốn sách thay đổi cách tôi nhìn thế giới</h3>
+      <div class="ngay">📅 10 tháng 2, 2026</div>
+      <p>Đọc sách là cách rẻ nhất để sống nhiều cuộc đời. Đây là 5 cuốn sách mình nghĩ ai cũng nên đọc ít nhất một lần...</p>
+      <a href="#" class="doc-them">Đọc thêm →</a>
+    </div>
+  </main>
+
+  <!-- FOOTER: Phần chân trang -->
+  <footer>
+    <p>© 2026 Blog Của Tôi — Làm với ❤️ tại Việt Nam</p>
+  </footer>
+
+</body>
+</html>
